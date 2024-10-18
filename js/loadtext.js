@@ -12,12 +12,10 @@ webText = {
         "menu-publications": { "eng": "Publications", "fr": "Publications"},
         "footer-div": {
             "eng": `<p>
-                        Contact me at: <a href="javascript:toggleContactForm()">callumdoneevans@gmail.com</a> or <i>c.evans@tudelft.nl</i><br>
-                        Last updated: <span id="last-updated"></span>
+                        Contact me at: <a href="javascript:toggleContactForm()">callumdoneevans@gmail.com</a> or <i>c.evans@tudelft.nl</i>
                     </p>`,
             "fr":  `<p>
-                        Me contacter au: <a href="javascript:toggleContactForm()">callumdoneevans@gmail.com</a> ou <i>c.evans@tudelft.nl</i><br>
-                        Dernière mise à jour: <span id="last-updated"></span>
+                        Me contacter au: <a href="javascript:toggleContactForm()">callumdoneevans@gmail.com</a> ou <i>c.evans@tudelft.nl</i>
                     </p>`
         },
         "contact-shadow": {
