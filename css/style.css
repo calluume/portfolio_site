@@ -215,20 +215,11 @@ a {
 
 #callum-outer {
     width: 50%;
-    height: 350px;
+    height: 400px;
     margin: 35px 25%;
 }
 #callum-inner {
-    background-image: url('https://i.imgur.com/ybXlSQV.jpg');
-}
-
-@media (min-width: 1200px) {
-    #callum-outer {
-        width: 30% !important;
-        height: 400px !important;
-        margin: 35px 35% !important;
-    }
-
+    background-image: url('https://i.imgur.com/gzBxFnC.jpeg');
 }
 
 #callumdiss-outer {
