@@ -335,6 +335,13 @@ function getLanguage() {
 
 function loadText(currentPage, language) {
     pages = ["all-pages", currentPage]
+    
+    currDate = new Date()
+    if (currDate.getMonth() == 11 && 17 <= currDate.getDate() && currDate.getDate() <= 31) {
+        snowDiv = document.createElement("div")
+        snowDiv.classList.add("snow-div")
+        document.body.appendChild(snowDiv)
+    }
 
     for (let i = 0; i < 2; i++) {
         for (var key in webText[pages[i]]){
