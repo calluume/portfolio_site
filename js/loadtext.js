@@ -318,10 +318,14 @@ webText = {
         },
         "publication1": {
             "eng": `<h1>A Reinforcement Learning Algorithm for Fair Electoral Redistricting in Parliamentary Systems</h1>
-                    <ul>Evans, Callum, and Hugo Barbosa. "A Reinforcement Learning Algorithm for Fair Electoral Redistricting in Parliamentary Systems."
-                    In <i>Machine Learning and Principles and Practice of Knowledge Discovery in Databases: International Workshops of ECML PKDD 2022, Grenoble,
-                    France, September 19–23, 2022, Proceedings, Part I,</i> pp. 167-180. Cham: Springer Nature Switzerland, 2023.
+                    <ul>Evans, C., & Barbosa, H. (2023). In <i>Machine Learning and Principles and Practice of Knowledge Discovery in Databases - International Workshops of ECML PKDD 2022,
+                    Proceedings</i> (pp. 167-180). (Communications in Computer and Information Science; Vol. 1752 CCIS). Springer Science and Business Media Deutschland GmbH.
                     <a href="https://doi.org/10.1007/978-3-031-23618-1_11">https://doi.org/10.1007/978-3-031-23618-1_11</a></ul>`
+        },
+        "publication2": {
+            "eng": `<h1>Impact of Pre-training on Deep Reinforcement Learning Ramp Metering Systems</h1>
+                    <ul>Evans, C., Rinaldi, M., Taale, H., & Hoogendoorn, S. P. (2025). In <i>Proceedings of the National Academy of Science’s Transportation Research Board
+                    104<sup>th</sup> Annual Meeting.</i></ul>`
         }
     }
 }
