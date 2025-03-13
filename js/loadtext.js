@@ -213,7 +213,7 @@ webText = {
                         The framework is available on <a href="https://pypi.org/project/tud-sumo/">PyPI</a> and <a href="https://github.com/tud-sumo/tud_sumo">GitHub</a>.
                         Full documentation and examples can be found at: <a href="https://tud-sumo.github.io/docs/">tud-sumo.github.io/docs/</a>.
                     </p>
-                    <div class="resizeable-outer-div project-img" style="height: 200px;"><div class="resizeable-inner-div" id="tudsumo"></div></div>`,
+                    <div class="resizeable-outer-div project-img" style="height: 260px;"><div class="resizeable-inner-div" id="tudsumo"></div></div>`,
             "fr":  `<p class="project-descr">
                     </p>
                     <div class="resizeable-outer-div project-img" style="height: 200px;"><div class="resizeable-inner-div" id="tudsumo"></div></div>`
