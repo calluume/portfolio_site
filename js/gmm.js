@@ -15,7 +15,7 @@ fetch(url)
     if (data.error) {
         console.error(data.error);
     } else {
-        document.getElementById("video-title").innerHTML = `<a href="${data.videoUrl}">${data.title}</a>`
+        //document.getElementById("video-title").innerHTML = `<a href="${data.videoUrl}">${data.title}</a>`
         window.location.href = data.videoUrl;
       console.log('Most recent weekday video:', data.title, data.videoUrl);
     }
