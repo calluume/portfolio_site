@@ -1,0 +1,50 @@
+
+
+<html>
+  <head>
+      <title>Next tram</title>
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta charset="utf-8">
+      <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.4.2/jquery.min.js"></script>
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Barrio&display=swap" rel="stylesheet">
+      <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyALvK0fdwfSRjg5e5qC1Kh9YPuP05aun8I&libraries=places"></script>
+      <script>
+            window.onload = function() {
+            const service = new google.maps.DirectionsService();
+            params = new URLSearchParams(document.location.search);
+            label = params.get("dest");
+            if (label == "work") {
+                end = "52.007699, 4.357295"
+                start = "52.111210, 4.280919"
+                label = "Delft"
+            } else {
+                end = "52.080948, 4.323026"
+                start = "52.110449, 4.284223"
+                label = "the station"
+            }
+            service.route({
+                origin: start,
+                destination: end,
+                travelMode: google.maps.TravelMode.TRANSIT,
+                transitOptions: {
+                modes: [google.maps.TransitMode.TRAM],
+                departureTime: new Date()  // 'now'
+                }
+            }, (result, status) => {
+                if (status === "OK") {
+                const leg = result.routes[0].legs[0];
+                const dep = leg.departure_time.text;
+                const step = leg.steps.find(s => s.travel_mode === "TRANSIT");
+                const line = step.transit.line.short_name;
+                $("#output").text(`The next number ${line} to ${label} leaves at ${dep}`);
+                } else {
+                $("#output").text(`Sorry, something went wrong`);
+                }
+            });
+            }
+    </script>
+  </head>
+  <body><div id="output"></div></body>
+</html>
