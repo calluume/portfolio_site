@@ -345,6 +345,11 @@ function loadText(currentPage, language) {
         snowDiv = document.createElement("div")
         snowDiv.classList.add("snow-div")
         document.body.appendChild(snowDiv)
+
+        const sleigh = document.createElement("img");
+        sleigh.src = "images/sleigh.gif";
+        sleigh.classList.add("santa-sleigh");
+        document.body.appendChild(sleigh);
     }
 
     for (let i = 0; i < 2; i++) {

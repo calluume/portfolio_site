@@ -551,6 +551,11 @@ textarea {
     100% {opacity: 1}
 }
 
+@keyframes snowFade {
+    0% {opacity: 0}
+    100% {opacity: 0.6}
+}
+
 @keyframes fadeOut {
     0% {opacity: 1}
     100% {opacity: 0}
@@ -611,5 +616,22 @@ textarea {
     background-image: url('../images/snow.gif');
     z-index: 8;
     pointer-events: none;
-    animation: fadeIn 5s ease forwards
+    animation: snowFade 5s ease forwards;
+}
+
+.santa-sleigh {
+    position: fixed;
+    top: 20%;
+    left: -200px;
+    width: 200px;
+    pointer-events: none;
+    z-index: 9999;
+    animation: sleighFly 30s linear infinite;
+}
+
+@keyframes sleighFly {
+    0% {left: -300px;}
+    20% {left: -300px;}
+    40% {left: 110vw;}
+    100% {left: 110vw;}
 }
