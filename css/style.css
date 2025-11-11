@@ -219,7 +219,7 @@ a {
     margin: 35px 25%;
 }
 #callum-inner {
-    background-image: url('https://i.imgur.com/gzBxFnC.jpeg');
+    background-image: url('../images/gzBxFnC.jpg');
 }
 
 #callumdiss-outer {
@@ -228,7 +228,7 @@ a {
     margin: 35px 30%;
 }
 #callumdiss-inner {
-    background-image: url('https://i.imgur.com/hQc2v7B.jpg');
+    background-image: url('../images/hQc2v7B.jpg');
 }
 
 .resizeable-outer-div {
@@ -321,24 +321,24 @@ a:hover {
     position: relative;
     background-repeat: none;
     background-size: auto 100%;
-    background-image: url('https://i.imgur.com/HplgaGI.gif');
+    background-image: url('../images/HplgaGI.gif');
 }
 #aco {
     /* ACO */
     position: relative;
     background-repeat: none;
     background-size: auto 100%;
-    background-image: url('https://i.imgur.com/ou5xGU3.png');
+    background-image: url('../images/ou5xGU3.png');
 }
 #mdt {
     /* MDT */
     position: relative;
-    background-image: url('https://i.imgur.com/rM5lKlj.png');
+    background-image: url('../images/rM5lKlj.png');
 }
 #webdev {
     /* Hunt Dayo */
     position: relative;
-    background-image: url('https://i.imgur.com/WjmreLp.png');
+    background-image: url('../images/WjmreLp.png');
 }
 
 .popup-div {
@@ -372,7 +372,7 @@ a:hover {
 }
 
 #popup-inner {
-    background-image: url('https://i.imgur.com/HplgaGI.gif');
+    background-image: url('../images/HplgaGI.gif');
 }
 
 .slideIn {
