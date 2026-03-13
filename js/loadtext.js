@@ -325,7 +325,7 @@ webText = {
         "publication2": {
             "eng": `<h1>Impact of Pre-training on Deep Reinforcement Learning Ramp Metering Systems</h1>
                     <ul>Evans, C., Rinaldi, M., Taale, H., & Hoogendoorn, S. P. (2025). In <i>Proceedings of the National Academy of Science’s Transportation Research Board
-                    104<sup>th</sup> Annual Meeting.</i></ul>`
+                    104<sup>th</sup> Annual Meeting.</i> <a href="https://research.tudelft.nl/en/publications/impact-of-pre-training-on-deep-reinforcement-learning-ramp-meteri/">Available online</a>.</ul>`
         }
     }
 }
