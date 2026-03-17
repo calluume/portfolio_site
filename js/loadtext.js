@@ -395,7 +395,7 @@ function getDateString(date, language) {
 }
 
 function displayLastUpdate(language) {
-    fetch("https://api.github.com/repos/calluume/calluume.github.io").then(function(response) {
+    fetch("https://api.github.com/repos/calluume/portfolio_site").then(function(response) {
         return response.json()
     }).then(function(data) {
         if (new Date(data.pushed_at) > new Date(data.updated_at)) {

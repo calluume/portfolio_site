@@ -1,34 +1,22 @@
 :root {
     --second-accent-eng: rgb(125, 169, 130);
     --second-accent-fr: rgb(55, 80, 92);
+
+    --bg-gradient-c1: rgba(181, 113, 14, 0.8);
+    --bg-gradient-c2: rgba(52, 47, 158, 0.8);
+    --bg-gradient-c3: rgba(213, 18, 18, 0.8);
+
+    --bg-gradient:
+        radial-gradient(circle at 15% 25%, var(--bg-gradient-c2), transparent 70.17%),
+        radial-gradient(circle at 85% 75%, var(--bg-gradient-c1), 7.98%, transparent 60.5%),
+        radial-gradient(circle at 60% 40%, var(--bg-gradient-c3), transparent),
+        linear-gradient(300deg, var(--bg-gradient-c1), var(--bg-gradient-c3));
 }
 
 @font-face {
-    font-family: 'Newsreader';
-    src: url('fonts/Newsreader/Newsreader-Light.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-}
+    font-family: 'Space Grotesk';
+    src: url('fonts/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf') format('truetype');
 
-@font-face {
-    font-family: 'Newsreader';
-    src: url('fonts/Newsreader/Newsreader-LightItalic.ttf') format('truetype');
-    font-weight: normal;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: 'Newsreader';
-    src: url('fonts/Newsreader/Newsreader-Medium.ttf') format('truetype');
-    font-weight: bold;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Newsreader';
-    src: url('fonts/Newsreader/Newsreader-MediumItalic.ttf') format('truetype');
-    font-weight: bold;
-    font-style: italic;
 }
 
 body {
@@ -36,11 +24,37 @@ body {
     height: 100%;
     max-width: 1300px;
     margin: 0 auto;
-    font-family: 'Newsreader', serif;
-    background-color: var(--main-bg);
+    font-family: 'Space Grotesk', sans-serif;
     color: var(--main-accent);
     line-height: 1.4;
+    background: var(--bg-gradient);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
 }
+
+/* soft blur layer */
+body::before, .contact-shadow::before {
+    content: "";
+    position: fixed;
+    inset: -60px;
+    background: inherit;
+    filter: blur(100px);
+    z-index: -2;
+}
+
+body::after, .contact-shadow::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.25;
+    z-index: -1;
+    filter: contrast(100%);
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='5' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='1.8'/%3E%3CfeFuncG type='linear' slope='1.8'/%3E%3CfeFuncB type='linear' slope='1.8'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    mix-blend-mode: soft-light;
+}
+
 
 main {
     min-height: 90vh;
@@ -48,7 +62,13 @@ main {
     border: none;
 }
 
-@media (max-width: 600px) {
+p {
+    line-height: 1.8em;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+}
+
+
+@media (max-width: 800px) {
     .homescreen-div {
         height: 50% !important;
     }
@@ -71,9 +91,12 @@ main {
     }
 
     #callum-outer {
-        margin: 35px 40px !important;
-        height: 40vh !important;
+        height: 60vh !important;
+    }
+
+    .resizeable-outer-div {
         width: auto !important;
+        margin: 35px 40px !important;
     }
 
     .experience-table {
@@ -143,21 +166,23 @@ a {
     text-decoration: none;
     user-select: none;
     width: 25%;
+    opacity: 0.9;
+}
+
+.menu-link a:hover {
+    opacity: 1;
 }
 
 .menu-table {
-    position: sticky;
     border-collapse: unset;
     top: 0px;
     left: calc(20% - 20px);
     font-size: 14pt;
     border-spacing: 20px;
     font-weight: 300;
-    background-color: var(--main-bg);
-    margin: 0 20%;
-    width: 60%;
+    margin: 0;
+    width: 100%;
     z-index: 6;
-    box-shadow: var(--main-bg) 0px 20px 20px 0px;
 }
 
 .homescreen-div {
@@ -170,13 +195,14 @@ a {
     font-size: 3em;
     bottom: 20%;
     font-weight: 400;
-    margin: 0 20%;
+    margin: 0 25%;
+    text-shadow: 0 0 3px rgba(0, 0, 0, 0.1) !important;
 }
 .content-div {
     width: 100%;
 }
 .content-inner-div {
-    margin: 0 20%;
+    margin: 0 25%;
 
 }
 .content-title {
@@ -223,16 +249,25 @@ a {
 }
 
 #callumdiss-outer {
-    width: 40%;
+    width: 50%;
     height: 350px;
-    margin: 35px 30%;
+    margin: 35px 25%;
 }
 #callumdiss-inner {
     background-image: url('../images/hQc2v7B.jpg');
 }
+#callumpres-outer {
+    width: 50%;
+    height: 350px;
+    margin: 35px 25%;
+}
+#callumpres-inner {
+    background-image: url('../images/pres.jpg');
+}
 
 .resizeable-outer-div {
     overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
 }
 
 @media (max-width: 600px) {
@@ -251,8 +286,8 @@ a {
 }
 
 .project-parent {
-    width: 60%;
-    margin: 60px 20% 40px;
+    width: 50%;
+    margin: 60px 25% 40px;
 }
 
 .project-tile {
@@ -433,10 +468,10 @@ a:hover {
     display: none;
     position: fixed;
     width: 100%;
-    max-width: 1300px;
     height: 100%;
     top: 0;
-    background: var(--main-bg);
+    left: 0;
+    background: var(--bg-gradient);
 }
 
 .contact-form-div {
@@ -473,7 +508,7 @@ a:hover {
 }
 
 input {
-    font-family: 'Newsreader', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     border: none;
     margin: 10px 0;
     background-color: white;
@@ -491,10 +526,10 @@ input[type=email] {
 }
 input[type=submit] {
     font-weight: bold;
-    font-family: 'Newsreader', serif;
+    font-family: 'Space Grotesk', sans-serif;
     padding: 15px;
     width: 50%;
-    background-color: var(--main-bg);
+    background: none;
     border: 1px solid var(--main-accent);
     color: var(--main-accent);
     cursor: pointer;
@@ -502,7 +537,7 @@ input[type=submit] {
 }
 input[type=submit]:hover {
     background-color: var(--main-accent);
-    color: var(--main-bg);
+    color: var(--bg-gradient-c2);
 }
 
 .sending {
@@ -512,7 +547,7 @@ input[type=submit]:hover {
 }
 
 textarea {
-    font-family: 'Newsreader', sans-serif;
+    font-family: 'Space Grotesk', sans-serif;
     width: 100%;
     height: 100px;
     padding: 15px;
