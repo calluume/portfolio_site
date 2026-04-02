@@ -56,10 +56,10 @@ webText = {
         "section1": {
             "eng": `<p class="content-txt">
                         I am currently a ${getPhDYear('eng')} year PhD student at TU Delft in the Netherlands, studying traffic management with reinforcement learning.
-                        My project involves designing reinforcement learning-based integrated traffic control systems for large-scale motorway networks,
+                        My project, which started in January 2023, involves designing reinforcement learning-based integrated traffic control systems for large-scale motorway networks,
                         combining measures such as ramp metering, variable speed limits and dynamic route guidance. In 2022, I graduated with a first-class MSci Computer Science degree at the
                         University of Exeter where I worked in many different fields including data science, evolutionary computation,
-                        artificial intelligence and machine learning. However, my main research interests surround Computer Science applications within
+                        artificial intelligence and machine learning. However, my broader research interests surround Computer Science applications within
                         urban, environmental and social sciences.
                     </p>`,
             "fr":  `<p class="content-txt">
@@ -413,7 +413,7 @@ function getPhDYear(lang) {
     currDate = new Date()
     startDate = new Date('January 15, 2023')
     year = currDate.getFullYear() - startDate.getFullYear()
-    years = {"eng": ["1<sup>st</sup>", "2<sup>nd</sup>", "3<sup>rd</sup>", "4<sup>th</sup>"],
+    years = {"eng": ["1<sup>st</sup>", "2<sup>nd</sup>", "3<sup>rd</sup>", "final"],
              "fr":  ["première", "deuxième", "troisième", "quatrième"]}
     if (year <= 3) {
         return years[lang][year]
