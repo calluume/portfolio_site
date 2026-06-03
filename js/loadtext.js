@@ -52,7 +52,7 @@ webText = {
         }
     },
     "home-page": {
-        "subheading": { "eng": "PhD Student", "fr": "Étudiant en Doctorat", "nl": "Promovendus in de informatica" },
+        "subheading": { "eng": "PhD Student in Traffic Management", "fr": "Étudiant en Doctorat", "nl": "Promovendus in de informatica" },
         "section1": {
             "eng": `<p class="content-txt">
                         I am currently a ${getPhDYear('eng')} year PhD student at TU Delft in the Netherlands, studying traffic management with reinforcement learning.
@@ -326,6 +326,10 @@ webText = {
             "eng": `<h1>Impact of Pre-training on Deep Reinforcement Learning Ramp Metering Systems</h1>
                     <ul>Evans, C., Rinaldi, M., Taale, H., & Hoogendoorn, S. P. (2025). In <i>Proceedings of the National Academy of Science’s Transportation Research Board
                     104<sup>th</sup> Annual Meeting.</i> Available on <a href="https://research.tudelft.nl/en/publications/impact-of-pre-training-on-deep-reinforcement-learning-ramp-meteri/">TU Delft Research Portal</a>.</ul>`
+        },
+        "publication3": {
+            "eng": `<h1>TUD-SUMO: A research-oriented SUMO wrapper for traffic simulation in python</h1>
+                    <ul>Evans, C., Rinaldi, M., Taale, H., & Hoogendoorn, S. P. (2026). In <i>SoftwareX</i> (Vol. 34, p. 102745). <a href="https://doi.org/10.1016/j.softx.2026.102745">https://doi.org/10.1016/j.softx.2026.102745</a></ul>`
         }
     }
 }
