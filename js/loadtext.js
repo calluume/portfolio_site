@@ -318,18 +318,22 @@ webText = {
         },
         "publication1": {
             "eng": `<h1>A Reinforcement Learning Algorithm for Fair Electoral Redistricting in Parliamentary Systems</h1>
-                    <ul>Evans, C., & Barbosa, H. (2023). In <i>Machine Learning and Principles and Practice of Knowledge Discovery in Databases - International Workshops of ECML PKDD 2022,
+                    <ul><b>Evans, C.</b>, & Barbosa, H. (2023). In <i>Machine Learning and Principles and Practice of Knowledge Discovery in Databases - International Workshops of ECML PKDD 2022,
                     Proceedings</i> (pp. 167-180). (Communications in Computer and Information Science; Vol. 1752 CCIS). Springer Science and Business Media Deutschland GmbH.
                     <a href="https://doi.org/10.1007/978-3-031-23618-1_11">https://doi.org/10.1007/978-3-031-23618-1_11</a></ul>`
         },
         "publication2": {
             "eng": `<h1>Impact of Pre-training on Deep Reinforcement Learning Ramp Metering Systems</h1>
-                    <ul>Evans, C., Rinaldi, M., Taale, H., & Hoogendoorn, S. P. (2025). In <i>Proceedings of the National Academy of Science’s Transportation Research Board
+                    <ul><b>Evans, C.</b>, Rinaldi, M., Taale, H., & Hoogendoorn, S. P. (2025). In <i>Proceedings of the National Academy of Science’s Transportation Research Board
                     104<sup>th</sup> Annual Meeting.</i> Available on <a href="https://research.tudelft.nl/en/publications/impact-of-pre-training-on-deep-reinforcement-learning-ramp-meteri/">TU Delft Research Portal</a>.</ul>`
         },
         "publication3": {
             "eng": `<h1>TUD-SUMO: A research-oriented SUMO wrapper for traffic simulation in python</h1>
-                    <ul>Evans, C., Rinaldi, M., Taale, H., & Hoogendoorn, S. P. (2026). In <i>SoftwareX</i> (Vol. 34, p. 102745). <a href="https://doi.org/10.1016/j.softx.2026.102745">https://doi.org/10.1016/j.softx.2026.102745</a></ul>`
+                    <ul><b>Evans, C.</b>, Rinaldi, M., Taale, H., & Hoogendoorn, S. P. (2026). In <i>SoftwareX</i> (Vol. 34, p. 102745). <a href="https://doi.org/10.1016/j.softx.2026.102745">https://doi.org/10.1016/j.softx.2026.102745</a></ul>`
+        },
+        "publication4": {
+            "eng": `<h1>Learning on the Job: How Reinforcement Learning Is Teaching Our Cities to Move</h1>
+                    <ul>Cheng, R., <b>Evans, C.</b> (2026). In <i>NM Magazine</i> (2026 #3). <a href="https://aimtt.nl/learning-hub/tutorials/reinforcement-learning/">aimtt.nl/learning-hub/tutorials/reinforcement-learning/</a></ul>`
         }
     }
 }
