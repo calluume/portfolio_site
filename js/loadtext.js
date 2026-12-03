@@ -331,7 +331,7 @@ webText = {
             "eng": `<h1>TUD-SUMO: A research-oriented SUMO wrapper for traffic simulation in python</h1>
                     <ul><b>Evans, C.</b>, Rinaldi, M., Taale, H., & Hoogendoorn, S. P. (2026). In <i>SoftwareX</i> (Vol. 34, p. 102745). <a href="https://doi.org/10.1016/j.softx.2026.102745">https://doi.org/10.1016/j.softx.2026.102745</a></ul>`
         },
-        "publication4": {
+        "publication4": { 
             "eng": `<h1>Learning on the Job: How Reinforcement Learning Is Teaching Our Cities to Move</h1>
                     <ul>Cheng, R., <b>Evans, C.</b> (2026). In <i>NM Magazine</i> (2026 #3). <a href="https://aimtt.nl/learning-hub/tutorials/reinforcement-learning/">aimtt.nl/learning-hub/tutorials/reinforcement-learning/</a></ul>`
         }
